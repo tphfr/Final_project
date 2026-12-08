@@ -1,0 +1,13 @@
+[workspace]
+authors = ["tphfr <t.phithiwat@gmail.com>"]
+channels = ['conda-forge']
+name = "Final_project"
+platforms = ["win-64", "osx-64", "osx-arm64"]
+version = "0.1.0"
+
+[tasks]
+build = "cmake -B build -G Ninja -DCMAKE_BUILD_TYPE=Release && cmake --build build"
+
+[dependencies]
+cmake = "*"
+ninja = "*"
